@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ISTools.Cli/ISTools.Cli.csproj" />
+    <Project Path="src/ISTools.Core/ISTools.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ISTools.Tests/ISTools.Tests.csproj" />
+  </Folder>
+</Solution>
